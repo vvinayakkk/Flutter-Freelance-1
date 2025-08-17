@@ -1,16 +1,27 @@
-# my_first_app
+# Boutique - Flutter UI Demo
 
-A new Flutter project.
+This is a UI-only Flutter e-commerce demo showcasing modern screens and transitions.
 
-## Getting Started
+Screens included:
+- Onboarding
+- Home (categories, banners, search, product grid)
+- Product details (hero image, add to cart)
+- Cart (update qty, checkout)
+- Checkout / Address
+- Profile (order history, settings)
 
-This project is a starting point for a Flutter application.
+Libraries used:
+- google_fonts
+- cached_network_image
+- flutter_svg
+- animations
 
-A few resources to get you started if this is your first Flutter project:
+How to run:
+1. cd into `my_first_app`
+2. flutter pub get
+3. flutter run
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Notes:
+- No backend or authentication implemented. Cart is kept in-memory via a simple service.
+- Product images are loaded from Unsplash URLs.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
